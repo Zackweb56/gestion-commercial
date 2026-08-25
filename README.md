@@ -33,56 +33,44 @@ J'ai contribué à la **maintenance évolutive** de cette application en apporta
 
 Bien que je n’aie pas développé cette application depuis zéro, j’ai effectué de nombreuses **améliorations fonctionnelles et techniques**, dont :
 
-## ✅ Refactorisation et mise à jour des modules :
+## 🔧 Mon rôle et mes contributions
 
-  #  🔄 Refonte complète du système de paiement :
+Bien que je n'aie pas développé cette application depuis zéro, j'ai effectué de nombreuses **améliorations fonctionnelles et techniques**, dont :
 
-        Gestion des acomptes depuis la facture principale
+### ✅ Refactorisation et mise à jour des modules
 
-        Historique des paiements par facture
+- **Refonte complète du système de paiement** :
+  - Gestion des acomptes depuis la facture principale
+  - Historique des paiements par facture
 
-  #  🧾 Optimisation du processus d'achat :
+- **Optimisation du processus d'achat** :
+  - Possibilité d'effectuer des acomptes dès la création de l'achat
+  - Liaison directe entre achats, fournisseurs et paiements
 
-        Possibilité d’effectuer des acomptes dès la création de l’achat
+- **Développement et amélioration des modules clients et ventes** :
+  - Création et gestion complète des fiches clients
+  - Suivi des ventes avec historique détaillé
+  - Intégration des devis et facturation avec gestion des statuts
 
-        Liaison directe entre achats, fournisseurs et paiements
+- **Refonte du module devis et facturation** :
+  - Génération automatique de devis et factures
+  - Gestion des statuts (brouillon, envoyé, accepté, refusé, payé)
+  - Suivi des échéances de paiement
 
-  #  👥 Développement et amélioration des modules clients et ventes :
+- **Correction d'erreurs logiques et amélioration de la base de données** :
+  - Résolution des problèmes de relations entre les tables (clés étrangères, jointures)
+  - Ajout et suppression de colonnes pour optimiser la structure
+  - Redesign de certaines tables pour garantir l'intégrité et la cohérence des données
 
-        Création et gestion complète des fiches clients
+- **Amélioration du système de notifications** :
+  - Notification automatique lors d'un paiement
+  - Intégration de tâches planifiées (cron) pour paiements programmés
 
-        Suivi des ventes avec historique détaillé
+- **Sécurisation de l'authentification** :
+  - Intégration de reCAPTCHA sur la page de connexion pour renforcer la sécurité contre les attaques automatisées
 
-        Intégration des devis et facturation avec gestion des statuts
-
-   # 📄 Refonte du module devis et facturation :
-
-        Génération automatique de devis et factures
-
-        Gestion des statuts (brouillon, envoyé, accepté, refusé, payé)
-
-        Suivi des échéances de paiement
-
-  # 🐞 Correction d'erreurs logiques et amélioration de la base de données :
-
-        Résolution des problèmes de relations entre les tables (clés étrangères, jointures)
-
-        Ajout et suppression de colonnes pour optimiser la structure
-
-        Redesign de certaines tables pour garantir l'intégrité et la cohérence des données
-
-  # 🔔 Amélioration du système de notifications :
-
-        Notification automatique lors d’un paiement
-
-        Intégration de tâches planifiées (cron) pour paiements programmés
-
-   # 🔐 Sécurisation de l'authentification :
-
-        Intégration de reCAPTCHA sur la page de connexion pour renforcer la sécurité contre les attaques automatisées
-
-   # ⚙️ Petites mises à jour diverses pour compatibilité avec les ** versions récentes de Laravel **
-
+- **Maintenance technique** :
+  - Mises à jour diverses pour compatibilité avec les versions récentes de Laravel
 ---
 
 ## 📸 Captures d’écran
